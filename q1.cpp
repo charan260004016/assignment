@@ -26,5 +26,5 @@ int main() {
         std::cout << "FULL";
     }
         
-
+return 0;
 }
