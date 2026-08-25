@@ -24,5 +24,5 @@ int main() {
     else {
         std::cout << "QUIET" << '\n';
     }
-
+return 0;
 }
