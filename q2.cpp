@@ -40,13 +40,6 @@ int main() {
         row = nextRow;
         column = nextColumn;
     }
-    else if (nextRow == 2 && nextColumn==4){
-        std::cout<<"the obstacle is there , so no move";
-    }
-    else if (nextRow == -1 || nextRow == 5 || nextColumn == -1 || nextColumn == 9){
-        std::cout<<"off the edge ,so no move";
-    }
-    
     
 
 
