@@ -28,7 +28,7 @@ int main() {
             dColumn = 1;
             break;
         default:
-            std::cout<<"invalid input";
+  
             break;
     }
 
